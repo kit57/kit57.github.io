@@ -1,274 +1,155 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <title>Laura Valencia Website Portfolio</title>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <link rel="shortcut icon" type="image/png" href="./images/baricon.png" />
-    <!-- link css file -->
-    <link rel="stylesheet" href="style.css">
-    <!-- link bootstrap CDN file -->
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/css/bootstrap.min.css" rel="stylesheet">
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/js/bootstrap.bundle.min.js"></script>
-    <!-- font awesome -->
-    <script src="https://kit.fontawesome.com/4cf448128e.js" crossorigin="anonymous"></script>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Laura Valencia Gracia · Data Scientist &amp; AI Engineer (GenAI &amp; NLP)</title>
+  <meta name="description" content="Laura Valencia Gracia is a Madrid-based Data Scientist and AI Engineer with 10+ years in NLP, building multi-agent systems, voice AI agents and LLM applications.">
+  <meta name="theme-color" content="#0d0d1a">
+
+  <!-- Social preview (LinkedIn, Slack, X…) -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://kit57.github.io/">
+  <meta property="og:title" content="Laura Valencia Gracia · Data Scientist (GenAI & NLP)">
+  <meta property="og:description" content="10+ years in NLP. Multi-agent systems, voice AI agents, LLM apps and clinical text mining.">
+  <meta property="og:image" content="https://kit57.github.io/images/og-image.png">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="icon" type="image/svg+xml" href="images/avatar.svg">
+  <link rel="icon" type="image/png" href="images/avatar.png">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Press+Start+2P&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
-    <!-- navigation menu -->
-    <nav class="navbar navbar-expand-lg fixed-top navbarScroll">
-        <div class="container">
-            <a class="navbar-brand" href="#">Laura</a>
-            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
-                <span class="navbar-toggler-icon"></span>
-            </button>
-            <div class="collapse navbar-collapse" id="navbarSupportedContent">
-                <ul class="navbar-nav ms-auto">
-                    <li class="nav-item active">
-                        <a class="nav-link" style='color:grey' href="#home">Home</a>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link" style='color:grey' href="#about">About</a>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link" style='color:grey' href="#projects">Projects</a>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link" style='color:grey' href="#contactme">Contact</a>
-                    </li>
-                </ul>
-                
-            </div>
-        </div>
-    </nav>
+  <a class="skip-link" href="#main">Skip to content</a>
 
-    </nav>
-    <!-- main banner -->
-    <section class="bgimage" id="home">
-        <div class="container-fluid">
-            <div class="row">
-            <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 home-text">
-                <h2 class="home_title">Hi, it's me Laura</h2>
-                <p class="home_desc">I am a NLP Consultant</p>
-            </div>
-            </div>
+  <header class="nav">
+    <div class="container nav__inner">
+      <a class="nav__brand" href="index.html" aria-label="Home">LV<span class="blink">_</span></a>
+      <button class="nav__toggle" aria-expanded="false" aria-controls="nav-links" aria-label="Open menu">
+        <span></span><span></span><span></span>
+      </button>
+      <nav id="nav-links" class="nav__links" aria-label="Main">
+        <a href="index.html" aria-current="page">Home</a>
+        <a href="about.html">About</a>
+        <a href="projects.html">Projects</a>
+        <a href="experience.html">Experience</a>
+        <a href="skills.html">Skills</a>
+        <a href="index.html#contact" class="nav__cta">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- ============ HERO ============ -->
+    <section class="hero">
+      <div class="container hero__inner">
+        <div class="hero__text">
+          <p class="pixel-label">Player 1 · Madrid, Spain</p>
+          <h1>Laura Valencia Gracia</h1>
+          <p class="hero__role">Data Scientist &amp; AI Engineer · <span class="accent">GenAI &amp; NLP</span></p>
+          <p class="hero__pitch">
+            I design and deploy <strong>multi-agent and voice AI systems</strong> at GFT. Over 10+ years I've turned
+            language into products: chatbots, sentiment and NER models, clinical text mining and now LLM agents.
+            I'm a computational linguist by training, so I care about how language actually works.
+          </p>
+          <div class="hero__actions">
+            <a class="btn btn--primary" href="projects.html">View projects</a>
+            <a class="btn" href="https://www.linkedin.com/in/laura-valencia-gracia-160109120/" target="_blank" rel="noopener">LinkedIn ↗</a>
+            <a class="btn" href="https://github.com/kit57" target="_blank" rel="noopener">GitHub ↗</a>
+          </div>
+          <ul class="hero__badges" aria-label="Highlights">
+            <li>Azure AI Engineer Associate</li>
+            <li>NVIDIA-Certified: Generative AI LLMs</li>
+            <li>Oracle Partner Awards 2023</li>
+          </ul>
         </div>
+        <div class="hero__avatar">
+          <img src="images/avatar.svg" width="320" height="320" alt="Pixel-art avatar of Laura wearing headphones, a red Muay Thai headband and boxing gloves">
+        </div>
+      </div>
     </section>
 
-    <!-- portfolio sections-->
-
-    <!-- about section-->
-    <section id="about">
-        <div class="container mt-4 pt-4">
-            <h1 class="text-center">About Me</h1>
-            <div class="row mt-4">
-                <div class="col-lg-4">
-                    <img src="images/about.jpeg" class= "imageAboutPage" alt="">
-                </div>
-
-                <div class="col-lg-8">
-                    <p> I am a highly motivated and hard-working computational linguist with a proven track record in designing chatbot conversational flow, text analytics and data mining. As student, I have focused in building a cancer ICD code automatic classifier and text mining in healthcare field. I also have excellent interpersonal skills, enabling me to interact with a wide range of clients. I am eager to be challenged so as to grow and improve my machine learning and deep learning skills further.
-                        
-                    </p>
-                    <div class="row mt-3">
-                        <div class="col-md-6">
-                            <ul>
-                                <li>Name: Laura Valencia Gracia</li>
-                                <li>Occupation: Computational Linguist/NLP developer</li>
-
-                            </ul>
-                        </div>
-                    </div>
-                    <div class="row mt-3">
-                        <p> Currently, I am collaborating in computer vision projects applying my object detection and semantic segmentation knowledge. Also, I'm improving my skills in Data Science by being a Kaggle contributor. 
-                        </p>
-
-                        <div role="contentinfo" class="techs" style="padding: 2rem">
-                            <p>Languages and tools I use: </p>
-                            <div class="row">
-                              <!-- Update the links to point to your accounts -->
-                              <ul class="techs-links">
-                                <li class="techs-link-item">
-                                    <img src="images/keras.png" title="Keras" class="img-responsive" alt="Keras" style="width: 100px;">
-                                </li>  
-                                <li class="techs-link-item">
-                                    <img src="images/python.png" class="img-responsive" alt="Python">
-                                </li>
-                                <li class="techs-link-item">
-                                    <img src="images/js.png" title="JS" class="img-responsive" alt="JS">
-                                </li>
-                                <li class="techs-link-item">
-                                    <img src="images/aws.png" title="AWS" class="img-responsive" alt="AWS" style="width: 65px;">
-                                </li>
-                                <li class="techs-link-item">
-                                    <img src="images/tf.png" title="TF" class="img-responsive" alt="TF" style="width: 100px;">
-                                </li>
-                                <li class="techs-link-item">
-                                    <img src="images/pytorch.png" title="Pytorch" class="img-responsive" alt="Pytorch" style="width: 100px;">
-                                </li>
-                                <li class="techs-link-item">
-                                    <img src="images/HTML.jpg" title="HTML" class="img-responsive" alt="HTML5">
-                                </li>
-                                <li class="techs-link-item">
-                                    <img src="images/bootstrap.png" title="Bootstrap" class="img-responsive" alt="Bootstrap">
-                                </li>                                                                                
-                              </ul>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-    </section>
-
-    <!-- projects section-->
-    <section id="projects">
-        <div class="container mt-3">
-            <h1 class="text-center">Projects</h1>
-            <div class="row">
-                <div class="col-lg-4 mt-4">
-                    <div class="card">
-                        <img class="card-img-top" src="images/polen.jpg" alt="Card image" style="width:100%">
-                        <div class="card-body">
-                            <h4 class="card-title">Polen Classification</h4>
-                            <p class="card-text">This was my first univerity project which consists on a binary classifier based on deep learning techniques.</p>
-                            <div class="text-center">
-                                <a href="https://github.com/kit57/polen_image_classification_tensorflow" class="btn btn-success">Link</a>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="col-lg-4 mt-4">
-                    <div class="card portfolioContent">
-                        <img class="card-img-top" src="images/hearbeat.gif" alt="Card image" style="width:100%">
-                        <div class="card-body">
-                            <h4 class="card-title">Heart beat anomaly detection</h4>
-                            <p class="card-text">A Deep learning sound classification model which aims to detect anomalies in the heartbeat of a person.</p>
-                            <div class="text-center">
-                                <a href="https://github.com/kit57/heartbeat_classification" class="btn btn-success">Link</a>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="col-lg-4 mt-4">
-                    <div class="card portfolioContent">
-                        <img class="card-img-top" src="images/kaggle.jpg" alt="Card image" style="width:100%">
-                        <div class="card-body">
-                            <h4 class="card-title">My Kaggle Home Page</h4>
-                            <p class="card-text">Here you can dive and find all the projects I have been submitting to Kaggle.</p>
-                            <div class="text-center">
-                                <a href="https://www.kaggle.com/lvalencia" class="btn btn-success">Link</a>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-
-            <!--<br>
-            <div class="row">
-                <div class="col-lg-4 mt-4">
-                    <div class="card portfolioContent">
-                        <img class="card-img-top" src="images/portfolioImage4.jpg" alt="Card image" style="width:100%">
-                        <div class="card-body">
-                            <h4 class="card-title">Messaging Service</h4>
-                            <p class="card-text">Lorem Ipsum is simply dummy text of the printing and typesetting industry.</p>
-                            <div class="text-center">
-                                <a href="#" class="btn btn-success">Link</a>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="col-lg-4 mt-4">
-                    <div class="card portfolioContent">
-                        <img class="card-img-top" src="images/portfolioImage1.jpg" alt="Card image" style="width:100%">
-                        <div class="card-body">
-                            <h4 class="card-title">Twitter Clone</h4>
-                            <p class="card-text">Lorem Ipsum is simply dummy text of the printing and typesetting industry.</p>
-                            <div class="text-center">
-                                <a href="#" class="btn btn-success">Link</a>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="col-lg-4 mt-4">
-                    <div class="card portfolioContent">
-                        <img class="card-img-top" src="images/portfolioImage4.jpg" alt="Card image" style="width:100%">
-                        <div class="card-body">
-                            <h4 class="card-title">Blog App</h4>
-                            <p class="card-text">Lorem Ipsum is simply dummy text of the printing and typesetting industry.</p>
-                            <div class="text-center">
-                                <a href="#" class="btn btn-success">Link</a>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div> -->
-    </section>
-
-    <!-- contact section-->
-    <section id="contactme">
-        <div class="container mt-3 contactContent">
-            <h1 class="text-center">Contact Me</h1>
-
-            <div class="row mt-4">
-                <div class="col-lg-6">
-                    <!-- to edit google map location goto https://www.embed-map.com type your location and follow instructions  -->
-                    <div style="overflow:hidden;max-width:100%;width:500px;height:500px;">
-                        <div id="embeddedmap-canvas" style="height:100%; width:100%;max-width:100%;">
-                            <iframe style="height:100%;width:100%;border:0;" frameborder="0" src="https://www.google.com/maps/embed/v1/place?q=madrid&key=AIzaSyBFw0Qbyq9zTFTd-tUY6dZWTgaQzuU17R8"></iframe>
-                        </div>
-                        <a class="codefor-googlemap" href="https://www.embed-map.com" id="grabmaps-authorization">https://www.embed-map.com</a>
-                        <style>#embeddedmap-canvas img{max-width:none!important;background:none!important;font-size: inherit;font-weight:inherit;}</style>
-                    </div>
-                </div>
-                    
-                <div class="col-lg-6">
-                    <p>If you want to contact me for business, you have some advice for me or just want to say "Hi 👋" in any case feel free
-                        to let me know. I will do my best to respond back as soon as possible 😊. The quickest way to reach out to me is 
-                        via email. </p>
-                    <!-- form fields -->
-                    <form name="Contact Form">
-                        <input id="contact_name" type="text" class="form-control form-control-lg" placeholder="Name" required>
-                        <input id="contact_email" type="email" class="form-control mt-3" placeholder="Email" required>
-                        <input id="contact_subject" type="text" class="form-control mt-3" placeholder="Subject" required>
-                        <div class="mb-3 mt-3">
-                            <textarea id="contact_message" class="form-control" rows="5" id="comment" name="text" placeholder="Type your message here" required></textarea>
-                        </div>
-                        <script>
-                            function sendMail() {
-                                var name = document.getElementById("contact_name").value;
-                                var email = document.getElementById("contact_email").value;
-                                var subject = document.getElementById("contact_subject").value;
-                                var body = document.getElementById("contact_message").value;
-                                window.location.href =  "mailto:maclakun@hotmail.com?subject=" + document.getElementById('contact_subject').value + "&body=" + document.getElementById('contact_message').value;
-                            }
-                        </script>    
-                        <a class="btn btn-success mt-3" onclick="sendMail()">Contact Me</a>
-                    </form>
-                          
-                </div>
-            </div>
+    <!-- ============ LEVEL SELECT ============ -->
+    <section class="section section--alt" aria-labelledby="select-title">
+      <div class="container">
+        <p class="pixel-label center-text">Select a level</p>
+        <h2 id="select-title" class="sr-only">Explore the portfolio</h2>
+        <div class="windows">
+          <a class="window" href="about.html">
+            <span class="window__bar"><span class="window__dots" aria-hidden="true"></span>player_profile.exe</span>
+            <span class="window__body">
+              <span class="window__title">About me</span>
+              <span class="window__teaser">From corpora and chatbots to LLM agents. Plus why Muay Thai and metal belong on a data scientist's CV.</span>
+              <span class="window__stats"><span>Class: AI Engineer</span><span>XP: 10+ yrs</span><span>Base: Madrid</span></span>
+            </span>
+            <span class="window__start">▶ Press start</span>
+          </a>
+          <a class="window" href="projects.html">
+            <span class="window__bar"><span class="window__dots" aria-hidden="true"></span>level_select.exe</span>
+            <span class="window__body">
+              <span class="window__title">Projects</span>
+              <span class="window__teaser">An AI repo assistant running on local LLMs, transformers coding cancer reports, a haunted rubber duck…</span>
+              <span class="window__stats"><span>5 levels</span><span>3 bonus stages</span><span>Best score: 0.86 ROC-AUC</span></span>
+            </span>
+            <span class="window__start">▶ Press start</span>
+          </a>
+          <a class="window" href="experience.html">
+            <span class="window__bar"><span class="window__dots" aria-hidden="true"></span>career_mode.exe</span>
+            <span class="window__body">
+              <span class="window__title">Experience</span>
+              <span class="window__teaser">Seven roles across semantic engines, chatbots, computer vision and multi-agent systems.</span>
+              <span class="window__stats"><span>Now: GFT</span><span>2 Oracle awards</span><span>2 master's</span></span>
+            </span>
+            <span class="window__start">▶ Press start</span>
+          </a>
+          <a class="window" href="skills.html">
+            <span class="window__bar"><span class="window__dots" aria-hidden="true"></span>skill_tree.exe</span>
+            <span class="window__body">
+              <span class="window__title">Skills &amp; certifications</span>
+              <span class="window__teaser">LangGraph, CrewAI, transformers, PyTorch, MLflow and the clouds they run on.</span>
+              <span class="window__stats"><span>Azure AI Engineer</span><span>NVIDIA GenAI LLMs</span><span>4 languages</span></span>
+            </span>
+            <span class="window__start">▶ Press start</span>
+          </a>
         </div>
+      </div>
     </section>
 
-
-    <!-- footer section-->
-    <footer id="footer">
-        <div class="container-fluid">
-            <!-- social media icons -->
-            <div class="social-awesomeicons mt-4">
-                <a href="mailto:maclakun@hotmail.com"></a><i class="fab fa-solid fa-envelope"></i></a>
-                <a href="https://www.linkedin.com/in/laura-valencia-gracia-160109120/" target="_blank"><i class="fab fa-brands fa-linkedin"></i></a>
-                <a href="https://github.com/kit57" target="_blank"><i class="fab fa-brands fa-github"></i></a>
-                <a href="https://www.kaggle.com/lvalencia" target="_blank"><i class="fab fa-brands fa-kaggle"></i></a>
-            </div>
+    <!-- ============ CONTACT ============ -->
+    <section id="contact" class="section">
+      <div class="container narrow center">
+        <p class="pixel-label">Insert coin to continue</p>
+        <h2 class="contact__title">Let's work together</h2>
+        <p>
+          Hiring for a GenAI, NLP or data science role, or want to talk about AI agents and language models?
+          The fastest way to reach me is email or LinkedIn.
+        </p>
+        <div class="hero__actions center">
+          <a class="btn btn--primary" href="mailto:maclakun@hotmail.com">Email me</a>
+          <a class="btn" href="https://www.linkedin.com/in/laura-valencia-gracia-160109120/" target="_blank" rel="noopener">LinkedIn ↗</a>
         </div>
-    </footer>
+      </div>
+    </section>
+  </main>
 
-    <!-- load javascript after loading all html content -->
-    <script src="script/script.js"></script>
+  <footer class="footer">
+    <div class="container footer__inner">
+      <p>© <span id="year">2026</span> Laura Valencia Gracia</p>
+      <nav aria-label="Profiles" class="footer__links">
+        <a href="https://github.com/kit57" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://www.linkedin.com/in/laura-valencia-gracia-160109120/" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="https://www.kaggle.com/lvalencia" target="_blank" rel="noopener">Kaggle</a>
+      </nav>
+      <p class="footer__hint">Psst: try the Konami code<span class="sr-only"> (up, up, down, down, left, right, left, right, B, A)</span><span class="keys" aria-hidden="true"><i class="key key--up"></i><i class="key key--up"></i><i class="key key--down"></i><i class="key key--down"></i><i class="key key--left"></i><i class="key key--right"></i><i class="key key--left"></i><i class="key key--right"></i></span>BA</p>
+    </div>
+  </footer>
+
+  <div class="toast" role="status" aria-live="polite"></div>
+  <script src="script/script.js"></script>
 </body>
-
 </html>

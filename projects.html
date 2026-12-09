@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Projects · Laura Valencia Gracia</title>
+  <meta name="description" content="Projects by Laura Valencia Gracia: LLM applications, clinical NLP with transformers, computer vision and hackathon builds.">
+  <meta name="theme-color" content="#0d0d1a">
+
+  <!-- Social preview (LinkedIn, Slack, X…) -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://kit57.github.io/projects.html">
+  <meta property="og:title" content="Projects · Laura Valencia Gracia">
+  <meta property="og:description" content="10+ years in NLP. Multi-agent systems, voice AI agents, LLM apps and clinical text mining.">
+  <meta property="og:image" content="https://kit57.github.io/images/og-image.png">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="icon" type="image/svg+xml" href="images/avatar.svg">
+  <link rel="icon" type="image/png" href="images/avatar.png">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Press+Start+2P&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="nav">
+    <div class="container nav__inner">
+      <a class="nav__brand" href="index.html" aria-label="Home">LV<span class="blink">_</span></a>
+      <button class="nav__toggle" aria-expanded="false" aria-controls="nav-links" aria-label="Open menu">
+        <span></span><span></span><span></span>
+      </button>
+      <nav id="nav-links" class="nav__links" aria-label="Main">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="projects.html" aria-current="page">Projects</a>
+        <a href="experience.html">Experience</a>
+        <a href="skills.html">Skills</a>
+        <a href="index.html#contact" class="nav__cta">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="page-head">
+      <div class="container">
+        <a class="page-head__back" href="index.html">◀ Back to start screen</a>
+        <p class="pixel-label">Level select</p>
+        <h1>Projects</h1>
+        <p class="page-head__intro">LLM apps, clinical NLP, audio and vision. Each one links to the code.</p>
+      </div>
+    </section>
+
+    <!-- ============ PROJECTS ============ -->
+    <section id="projects" class="section">
+      <div class="container">
+
+        <div class="projects">
+          <article class="card card--featured">
+            <div class="card__head">
+              <img class="card__icon pixel-icon" src="images/icons/robot.svg" alt="" width="40" height="40">
+              <p class="card__kicker">GenAI · LLM application</p>
+              <h3>RepoAI: AI administrator for GitHub repos</h3>
+            </div>
+            <p>
+              A chat assistant that keeps track of all your repositories, answers questions about their state
+              and suggests improvements. It runs on a local open-weight model by default, so no API key is needed.
+            </p>
+            <ul class="card__points">
+              <li><strong>Multi-provider LLM layer:</strong> Ollama (Gemma 3), Claude or OpenAI, with per-request override and automatic fallback</li>
+              <li><strong>LLM usage &amp; cost tracing:</strong> SQLite, JSON logs and opt-in OpenTelemetry</li>
+              <li>Context selection over repo contents, streaming responses, session management</li>
+            </ul>
+            <ul class="tags">
+              <li>Python</li><li>FastAPI</li><li>React</li><li>Ollama</li><li>Claude API</li><li>OpenTelemetry</li><li>Docker</li>
+            </ul>
+            <div class="card__links">
+              <a href="https://github.com/kit57/repo-admin" target="_blank" rel="noopener">Code ↗</a>
+            </div>
+          </article>
+
+          <article class="card card--featured">
+            <div class="card__head">
+              <img class="card__icon pixel-icon" src="images/icons/report.svg" alt="" width="40" height="40">
+              <p class="card__kicker">Clinical NLP · Master's thesis</p>
+              <h3>Automatic cancer coding of Spanish clinical reports</h3>
+            </div>
+            <p>
+              Multi-label classification of Spanish oncology clinical cases into <strong>623 ICD-O tumour-morphology
+              codes</strong> (CANTEMIST shared task). I fine-tuned and compared three transformer encoders with the same
+              training recipe.
+            </p>
+            <div class="metric-row" role="list" aria-label="Micro ROC-AUC on 250 held-out documents">
+              <div class="metric" role="listitem"><span class="metric__value">0.86</span><span class="metric__label">Multilingual BERT</span></div>
+              <div class="metric" role="listitem"><span class="metric__value">0.75</span><span class="metric__label">RoBERTa-base</span></div>
+              <div class="metric" role="listitem"><span class="metric__value">0.70</span><span class="metric__label">BERT-SciELO (es)</span></div>
+            </div>
+            <p class="small muted">Micro ROC-AUC on 250 held-out documents. The general multilingual model beat the Spanish biomedical one.</p>
+            <ul class="tags">
+              <li>PyTorch</li><li>Hugging Face</li><li>BERT</li><li>RoBERTa</li><li>Multi-label</li>
+            </ul>
+            <div class="card__links">
+              <a href="https://github.com/kit57/TFM_CANTEMIST" target="_blank" rel="noopener">Code &amp; write-up ↗</a>
+            </div>
+          </article>
+
+          <article class="card">
+            <img class="card__icon pixel-icon" src="images/icons/graph.svg" alt="" width="40" height="40">
+            <p class="card__kicker">NLP · Network analysis</p>
+            <h3>Word co-occurrence graphs</h3>
+            <p>
+              A CLI that turns a folder of documents into a co-occurrence network of nouns and adjectives
+              (spaCy POS tagging) and exports it in Pajek format. Configurable window size, directed or undirected.
+            </p>
+            <ul class="tags"><li>Python</li><li>spaCy</li><li>Graphs</li></ul>
+            <div class="card__links">
+              <a href="https://github.com/kit57/co_occurrence_graph_creation" target="_blank" rel="noopener">Code ↗</a>
+            </div>
+          </article>
+
+          <article class="card">
+            <img class="card__icon pixel-icon" src="images/icons/heart.svg" alt="" width="40" height="40">
+            <p class="card__kicker">Audio · Deep learning</p>
+            <h3>Heartbeat sound classification</h3>
+            <p>
+              Five-class classification of heartbeat recordings (normal, murmur, extrasystole, extra sound, artifact).
+              I compared an LSTM on audio features, a CNN on spectrogram images and a Random Forest. The baseline
+              won: <strong>0.75</strong> accuracy vs. 0.69 (LSTM) and 0.54 (CNN).
+            </p>
+            <ul class="tags"><li>librosa</li><li>LSTM</li><li>CNN</li><li>scikit-learn</li></ul>
+            <div class="card__links">
+              <a href="https://github.com/kit57/heartbeat_classification" target="_blank" rel="noopener">Code ↗</a>
+            </div>
+          </article>
+
+          <article class="card">
+            <img class="card__icon pixel-icon" src="images/icons/flower.svg" alt="" width="40" height="40">
+            <p class="card__kicker">Computer vision</p>
+            <h3>Pollen image classification</h3>
+            <p>
+              Binary classification of <em>Kunzea</em> vs. <em>Leptospermum</em> pollen grains. I built up from a
+              logistic-regression baseline through deeper networks with dropout to <strong>VGG16 transfer learning</strong>.
+            </p>
+            <ul class="tags"><li>TensorFlow</li><li>Keras</li><li>Transfer learning</li></ul>
+            <div class="card__links">
+              <a href="https://github.com/kit57/polen_image_classification_tensorflow" target="_blank" rel="noopener">Code ↗</a>
+            </div>
+          </article>
+        </div>
+
+        <h3 class="subhead"><span class="pixel-label pixel-label--small">Bonus stage</span> Recent builds &amp; hackathons</h3>
+        <ul class="mini-list">
+          <li>
+            <a href="https://github.com/kit57/ghost_in_the_machine" target="_blank" rel="noopener">Quackula ↗</a>
+            <span>A haunted rubber-duck coding companion that finds "cursed" code smells and talks back while you debug. Runs on a local LLM via Ollama.</span>
+          </li>
+          <li>
+            <a href="https://github.com/kit57/dev_presagechallenge" target="_blank" rel="noopener">Signal Session ↗</a>
+            <span>A consent-first interview workspace (Electron + Android) showing a live breathing-rate signal with the Presage SmartSpectra SDK. Built for a DEV challenge in 2026.</span>
+          </li>
+          <li>
+            <a href="https://github.com/kit57/touch_grass" target="_blank" rel="noopener">Hacktoberfest 2026 ↗</a>
+            <span>Three weekly projects: <a href="https://github.com/kit57/touch_grass" target="_blank" rel="noopener">touch_grass</a>, <a href="https://github.com/kit57/side_hustle_hacktoberfest2026" target="_blank" rel="noopener">side_hustle</a> and <a href="https://github.com/kit57/slow_and_steady" target="_blank" rel="noopener">slow_and_steady</a>.</span>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <nav class="next-level" aria-label="Next page">
+      <div class="container">
+        <a href="experience.html" class="next-level__link">
+          <span class="pixel-label pixel-label--small">Next level ▶</span>
+          <span class="next-level__title">Career mode: Experience</span>
+        </a>
+      </div>
+    </nav>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <p>© <span id="year">2026</span> Laura Valencia Gracia</p>
+      <nav aria-label="Profiles" class="footer__links">
+        <a href="https://github.com/kit57" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://www.linkedin.com/in/laura-valencia-gracia-160109120/" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="https://www.kaggle.com/lvalencia" target="_blank" rel="noopener">Kaggle</a>
+      </nav>
+      <p class="footer__hint">Psst: try the Konami code<span class="sr-only"> (up, up, down, down, left, right, left, right, B, A)</span><span class="keys" aria-hidden="true"><i class="key key--up"></i><i class="key key--up"></i><i class="key key--down"></i><i class="key key--down"></i><i class="key key--left"></i><i class="key key--right"></i><i class="key key--left"></i><i class="key key--right"></i></span>BA</p>
+    </div>
+  </footer>
+
+  <div class="toast" role="status" aria-live="polite"></div>
+  <script src="script/script.js"></script>
+</body>
+</html>
